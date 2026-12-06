@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - work/elory-source-inspection-2026-11-17
+      - work/elory-source-recovery-2026-12-06
     paths:
       - .github/workflows/export-elory-source.yml
 permissions:
